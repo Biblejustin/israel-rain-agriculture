@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T12:43:14.902925+00:00",
+  "generated_at": "2026-12-04T12:50:11.727889+00:00",
   "product": "CRU-CY4.10",
   "latest_complete_rain_year": {
     "year": 2025,
@@ -217,6 +217,6 @@
   "inputs_sha256": {
     "data/faostat_crop_measures.csv": "fd52100773940431abb841ae8e9cf8fc3ec8409925db076553d4c9adb2f3e432",
     "data/water_covariates_reported.csv": "b0ab9668cd3a75420937f0a0b2960cbe08c1f603102c0fcd45f6480a555ee339",
-    "data/climate/source_manifest.json": "ba12d42d4314e14429cd66b53231be3b7cdb324a83604169d8d9edb36e03aa92"
+    "data/climate/source_manifest.json": "e7897dc2ab0089e1ca5c236d8d1b3e28f6031269ba1d7835d2533a42e9fb3a45"
   }
 }
