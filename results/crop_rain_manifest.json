@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:42:18.960746+00:00",
+  "generated_at": "2026-12-06T12:43:01.896101+00:00",
   "status": "historical exploratory analysis; holdout not evaluated",
   "analysis_end": 2023,
   "rain_product": "CRU TS4.08 country mean, complete Oct-Sep years",
@@ -33,7 +33,7 @@
   "input_sha256": {
     "analysis_plan.json": "0f9f4ae83239dff5b8ce243be2bc402f70d4d04aac54b28025c5f717de1b3beb",
     "data/rain_cckp_monthly.csv": "67ca56ed016f4d681012a0410d185d8c5661425243f18a011bc710fc09be585b",
-    "data/faostat_crop_measures.csv": "fd52100773940431abb841ae8e9cf8fc3ec8409925db076553d4c9adb2f3e432",
+    "data/faostat_crop_measures.csv": "cad96cdeba3d4ecd113d38da83d870798fcb7929dcb755fe47c7f7d6218262df",
     "data/wb_cereal_yield.csv": "e52fe5e4f32c955602c89ad1d066bb642325f7ee7741e8ca22d4a8aa9a20e0bd"
   }
 }
