@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:50:37.962741+00:00",
+  "generated_at": "2027-01-02T12:44:30.644627+00:00",
   "kinneret": {
     "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=2de7b543-e13d-4e7e-b4c8-56071bc4d3c8",
     "resource_id": "2de7b543-e13d-4e7e-b4c8-56071bc4d3c8",
@@ -8,7 +8,7 @@
     "location": "Lake Kinneret, Israel",
     "unit": "m relative to source sea-level datum",
     "publication_date": null,
-    "fetched_at": "2027-01-01T12:50:31.325468+00:00",
+    "fetched_at": "2027-01-02T12:44:25.466030+00:00",
     "observations": 11434,
     "observation_start": "1966-09-01",
     "observation_end": "2026-12-31",
@@ -21,7 +21,7 @@
     "max_observation_gap_days": 50,
     "coverage_status": "Observed measurement dates only; gaps retained; latest observation is not certified completeness",
     "denominator": "one level measurement per listed date; no population denominator",
-    "sha256": "ad5895577ef5c8d1bf90d74959095dc8a8c970edb66d9c89b51693f9c180dc87",
+    "sha256": "482c6f9799501d29cf44c358a56e713d889a2e3666573fe8835c1a7f67f4ba47",
     "limitations": "Level responds to pumping, transfers, evaporation and inflow. Gauge datum is source-defined. No prophetic threshold."
   },
   "historical_rain": {
